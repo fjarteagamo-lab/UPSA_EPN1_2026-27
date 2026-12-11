@@ -1,0 +1,241 @@
+﻿fecha,mes,producto,categoria,cliente,provincia,canal,unidades,precio_unitario
+2026-01-04,1,Post-its,Papel,Beta Consultores,Madrid,Web,24,8.5
+2026-01-04,1,Post-its,Papel,Theta Seguros,Madrid,Web,11,8.5
+2026-01-09,1,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Comercial,11,15.0
+2026-01-09,1,Carpeta archivadora,Archivo,Theta Seguros,Madrid,Comercial,51,5.5
+2026-01-10,1,Papel A4,Papel,Gamma Logística,Valladolid,Web,32,24.0
+2026-01-12,1,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,12,15.0
+2026-01-13,1,Papel A4,Papel,Zeta Abogados,Valencia,Web,33,24.0
+2026-01-15,1,Papel A4,Papel,Beta Consultores,Madrid,Comercial,36,24.0
+2026-01-16,1,Bolígrafo azul,Escritura,Acme S.L.,Salamanca,Comercial,5,15.0
+2026-01-16,1,Papel A4,Papel,Delta Formación,Salamanca,Web,13,24.0
+2026-01-16,1,Post-its,Papel,Epsilon Retail,Madrid,Web,23,8.5
+2026-01-17,1,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Comercial,54,5.5
+2026-01-18,1,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,12,15.0
+2026-01-20,1,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Web,12,15.0
+2026-01-20,1,Toner impresora,Consumibles,Theta Seguros,Madrid,Comercial,2,68.0
+2026-01-21,1,Carpeta archivadora,Archivo,Theta Seguros,Madrid,Web,54,5.5
+2026-01-23,1,Bolígrafo azul,Escritura,Acme S.L.,Salamanca,Web,8,15.0
+2026-01-23,1,Bolígrafo azul,Escritura,Eta Ingeniería,Valladolid,Comercial,7,15.0
+2026-01-27,1,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,38,24.0
+2026-01-27,1,Papel A4,Papel,Beta Consultores,Madrid,Web,23,24.0
+2026-02-02,2,Carpeta archivadora,Archivo,Acme S.L.,Salamanca,Comercial,32,5.5
+2026-02-03,2,Papel A4,Papel,Beta Consultores,Madrid,Web,16,24.0
+2026-02-03,2,Carpeta archivadora,Archivo,Theta Seguros,Madrid,Comercial,32,5.5
+2026-02-04,2,Post-its,Papel,Beta Consultores,Madrid,Comercial,16,8.5
+2026-02-05,2,Grapadora,Pequeño material,Epsilon Retail,Madrid,Comercial,8,12.0
+2026-02-07,2,Post-its,Papel,Zeta Abogados,Valencia,Comercial,12,8.5
+2026-02-08,2,Papel A4,Papel,Acme S.L.,Salamanca,Web,40,24.0
+2026-02-09,2,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Web,10,15.0
+2026-02-09,2,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Comercial,40,5.5
+2026-02-11,2,Carpeta archivadora,Archivo,Theta Seguros,Madrid,Comercial,27,5.5
+2026-02-15,2,Toner impresora,Consumibles,Beta Consultores,Madrid,Comercial,5,68.0
+2026-02-16,2,Toner impresora,Consumibles,Gamma Logística,Valladolid,Comercial,5,68.0
+2026-02-18,2,Papel A4,Papel,Gamma Logística,Valladolid,Web,38,24.0
+2026-02-21,2,Post-its,Papel,Acme S.L.,Salamanca,Comercial,20,8.5
+2026-02-22,2,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Comercial,31,5.5
+2026-02-22,2,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Web,5,15.0
+2026-02-23,2,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,5,15.0
+2026-02-24,2,Toner impresora,Consumibles,Gamma Logística,Valladolid,Comercial,1,68.0
+2026-02-26,2,Post-its,Papel,Acme S.L.,Salamanca,Web,15,8.5
+2026-02-26,2,Papel A4,Papel,Delta Formación,Salamanca,Comercial,40,24.0
+2026-03-01,3,Post-its,Papel,Beta Consultores,Madrid,Web,23,8.5
+2026-03-01,3,Toner impresora,Consumibles,Theta Seguros,Madrid,Web,4,68.0
+2026-03-04,3,Toner impresora,Consumibles,Gamma Logística,Valladolid,Comercial,1,68.0
+2026-03-06,3,Papel A4,Papel,Beta Consultores,Madrid,Comercial,37,24.0
+2026-03-07,3,Grapadora,Pequeño material,Gamma Logística,Valladolid,Comercial,4,12.0
+2026-03-09,3,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Comercial,12,15.0
+2026-03-09,3,Carpeta archivadora,Archivo,Gamma Logística,Valladolid,Comercial,36,5.5
+2026-03-10,3,Papel A4,Papel,Gamma Logística,Valladolid,Comercial,25,24.0
+2026-03-13,3,Papel A4,Papel,Eta Ingeniería,Valladolid,Web,22,24.0
+2026-03-16,3,Carpeta archivadora,Archivo,Acme S.L.,Salamanca,Comercial,53,5.5
+2026-03-17,3,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,11,15.0
+2026-03-17,3,Post-its,Papel,Beta Consultores,Madrid,Comercial,15,8.5
+2026-03-18,3,Grapadora,Pequeño material,Gamma Logística,Valladolid,Web,7,12.0
+2026-03-23,3,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Comercial,33,5.5
+2026-03-25,3,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,17,24.0
+2026-03-25,3,Grapadora,Pequeño material,Epsilon Retail,Madrid,Comercial,7,12.0
+2026-03-25,3,Post-its,Papel,Gamma Logística,Valladolid,Web,8,8.5
+2026-03-26,3,Papel A4,Papel,Beta Consultores,Madrid,Web,17,24.0
+2026-03-28,3,Papel A4,Papel,Delta Formación,Salamanca,Comercial,32,24.0
+2026-03-28,3,Post-its,Papel,Theta Seguros,Madrid,Web,25,8.5
+2026-04-01,4,Carpeta archivadora,Archivo,Delta Formación,Salamanca,Comercial,34,5.5
+2026-04-02,4,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Web,38,5.5
+2026-04-03,4,Grapadora,Pequeño material,Acme S.L.,Salamanca,Web,10,12.0
+2026-04-04,4,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,30,24.0
+2026-04-05,4,Papel A4,Papel,Acme S.L.,Salamanca,,39,24.0
+2026-04-07,4,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,4,15.0
+2026-04-08,4,Papel A4,Papel,Epsilon Retail,Madrid,Comercial,23,24.0
+2026-04-09,4,Toner impresora,Consumibles,Gamma Logística,Valladolid,Web,5,68.0
+2026-04-10,4,Papel A4,Papel,Gamma Logística,Valladolid,Comercial,22,24.0
+2026-04-11,4,Bolígrafo azul,Escritura,Acme S.L.,Salamanca,Comercial,8,15.0
+2026-04-11,4,Toner impresora,Consumibles,Zeta Abogados,Valencia,Comercial,4,68.0
+2026-04-13,4,Papel A4,Papel,Eta Ingeniería,Valladolid,Web,34,24.0
+2026-04-18,4,Grapadora,Pequeño material,Epsilon Retail,Madrid,Comercial,8,12.0
+2026-04-18,4,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Web,29,5.5
+2026-04-20,4,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Web,11,15.0
+2026-04-22,4,Toner impresora,Consumibles,Epsilon Retail,Madrid,Comercial,3,68.0
+2026-04-22,4,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Web,9,15.0
+2026-04-23,4,Post-its,Papel,Beta Consultores,Madrid,Comercial,18,8.5
+2026-04-23,4,Toner impresora,Consumibles,Delta Formación,Salamanca,Comercial,3,68.0
+2026-04-27,4,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,36,24.0
+2026-05-01,5,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Comercial,9,15.0
+2026-05-03,5,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,18,24.0
+2026-05-05,5,Bolígrafo azul,Escritura,Acme S.L.,Salamanca,Web,11,15.0
+2026-05-05,5,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,37,24.0
+2026-05-06,5,Post-its,Papel,Gamma Logística,Valladolid,Comercial,8,8.5
+2026-05-06,5,Post-its,Papel,Zeta Abogados,Valencia,Comercial,20,8.5
+2026-05-07,5,Toner impresora,Consumibles,Acme S.L.,Salamanca,Web,4,68.0
+2026-05-10,5,Papel A4,Papel,Delta Formación,Salamanca,Comercial,19,24.0
+2026-05-10,5,Post-its,Papel,Epsilon Retail,Madrid,Comercial,8,8.5
+2026-05-10,5,Bolígrafo azul,Escritura,Zeta Abogados,Valencia,Comercial,9,15.0
+2026-05-12,5,Post-its,Papel,Gamma Logística,Valladolid,Comercial,12,8.5
+2026-05-13,5,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Web,4,15.0
+2026-05-14,5,Post-its,Papel,Gamma Logística,Valladolid,Web,5,8.5
+2026-05-17,5,Carpeta archivadora,Archivo,Acme S.L.,Salamanca,Web,24,5.5
+2026-05-18,5,Bolígrafo azul,Escritura,Zeta Abogados,Valencia,Web,10,15.0
+2026-05-19,5,Post-its,Papel,Beta Consultores,Madrid,Web,7,8.5
+2026-05-21,5,Papel A4,Papel,Theta Seguros,Madrid,Web,13,24.0
+2026-05-23,5,Post-its,Papel,Acme S.L.,Salamanca,Web,7,8.5
+2026-05-26,5,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Comercial,6,15.0
+2026-05-27,5,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Comercial,39,5.5
+2026-06-02,6,Toner impresora,Consumibles,Gamma Logística,Valladolid,Comercial,5,68.0
+2026-06-03,6,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Comercial,3,15.0
+2026-06-04,6,Papel A4,Papel,Delta Formación,Salamanca,Web,16,24.0
+2026-06-09,6,Papel A4,Papel,Epsilon Retail,Madrid,Comercial,14,24.0
+2026-06-11,6,Papel A4,Papel,Delta Formación,Salamanca,Web,31,24.0
+2026-06-13,6,Post-its,Papel,Delta Formación,Salamanca,Web,12,8.5
+2026-06-14,6,Grapadora,Pequeño material,Eta Ingeniería,Valladolid,Comercial,9,12.0
+2026-06-14,6,Grapadora,Pequeño material,Theta Seguros,Madrid,Web,9,12.0
+2026-06-18,6,Grapadora,Pequeño material,Epsilon Retail,Madrid,Comercial,9,12.0
+2026-06-20,6,Carpeta archivadora,Archivo,Epsilon Retail,Madrid,Comercial,46,5.5
+2026-06-21,6,Post-its,Papel,Acme S.L.,Salamanca,Comercial,15,8.5
+2026-06-22,6,Post-its,Papel,Beta Consultores,Madrid,Web,20,8.5
+2026-06-22,6,Grapadora,Pequeño material,Delta Formación,Salamanca,Comercial,7,12.0
+2026-06-23,6,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Comercial,7,15.0
+2026-06-23,6,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,29,24.0
+2026-06-24,6,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Comercial,8,15.0
+2026-06-26,6,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Web,8,15.0
+2026-06-27,6,Papel A4,Papel,Epsilon Retail,Madrid,,24,24.0
+2026-06-28,6,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Web,42,5.5
+2026-06-28,6,Toner impresora,Consumibles,Zeta Abogados,Valencia,Comercial,2,68.0
+2026-07-02,7,Carpeta archivadora,Archivo,Gamma Logística,Valladolid,Comercial,43,5.5
+2026-07-03,7,Toner impresora,Consumibles,Zeta Abogados,Valencia,Comercial,3,68.0
+2026-07-07,7,Papel A4,Papel,Delta Formación,Salamanca,Comercial,26,24.0
+2026-07-07,7,Papel A4,Papel,Gamma Logística,Valladolid,Web,14,24.0
+2026-07-09,7,Grapadora,Pequeño material,Gamma Logística,Valladolid,Comercial,10,12.0
+2026-07-09,7,Grapadora,Pequeño material,Theta Seguros,Madrid,Comercial,6,12.0
+2026-07-12,7,Toner impresora,Consumibles,Eta Ingeniería,Valladolid,Comercial,5,68.0
+2026-07-12,7,Papel A4,Papel,Gamma Logística,Valladolid,Web,40,24.0
+2026-07-14,7,Papel A4,Papel,Delta Formación,Salamanca,Web,39,24.0
+2026-07-16,7,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Comercial,40,5.5
+2026-07-17,7,Grapadora,Pequeño material,Eta Ingeniería,Valladolid,Comercial,2,12.0
+2026-07-20,7,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Web,7,15.0
+2026-07-22,7,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Web,12,15.0
+2026-07-23,7,Post-its,Papel,Theta Seguros,Madrid,Comercial,6,8.5
+2026-07-25,7,Papel A4,Papel,Gamma Logística,Valladolid,,29,24.0
+2026-07-25,7,Toner impresora,Consumibles,Theta Seguros,Madrid,Comercial,3,68.0
+2026-07-26,7,Grapadora,Pequeño material,Acme S.L.,Salamanca,Web,2,12.0
+2026-07-27,7,Post-its,Papel,Beta Consultores,Madrid,Web,25,8.5
+2026-07-28,7,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Web,7,15.0
+2026-07-28,7,Bolígrafo azul,Escritura,Eta Ingeniería,Valladolid,Web,12,15.0
+2026-08-02,8,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,39,24.0
+2026-08-05,8,Toner impresora,Consumibles,Gamma Logística,Valladolid,Web,1,68.0
+2026-08-06,8,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,9,15.0
+2026-08-07,8,Post-its,Papel,Eta Ingeniería,Valladolid,Web,19,8.5
+2026-08-07,8,Toner impresora,Consumibles,Eta Ingeniería,Valladolid,Comercial,2,68.0
+2026-08-07,8,Grapadora,Pequeño material,Gamma Logística,Valladolid,Comercial,9,12.0
+2026-08-12,8,Toner impresora,Consumibles,Beta Consultores,Madrid,Comercial,4,68.0
+2026-08-12,8,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Comercial,5,15.0
+2026-08-13,8,Papel A4,Papel,Theta Seguros,Madrid,Web,36,24.0
+2026-08-15,8,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Web,7,15.0
+2026-08-16,8,Toner impresora,Consumibles,Acme S.L.,Salamanca,Comercial,5,68.0
+2026-08-16,8,Papel A4,Papel,Beta Consultores,Madrid,Comercial,37,24.0
+2026-08-18,8,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,29,24.0
+2026-08-20,8,Carpeta archivadora,Archivo,Beta Consultores,Madrid,Comercial,47,5.5
+2026-08-21,8,Toner impresora,Consumibles,Epsilon Retail,Madrid,Comercial,3,68.0
+2026-08-21,8,Bolígrafo azul,Escritura,Zeta Abogados,Valencia,Web,4,15.0
+2026-08-23,8,Carpeta archivadora,Archivo,Epsilon Retail,Madrid,,21,5.5
+2026-08-24,8,Papel A4,Papel,Beta Consultores,Madrid,Comercial,31,24.0
+2026-08-24,8,Post-its,Papel,Theta Seguros,Madrid,Comercial,11,8.5
+2026-08-28,8,Post-its,Papel,Delta Formación,Salamanca,Web,25,8.5
+2026-09-01,9,Post-its,Papel,Gamma Logística,Valladolid,Web,8,8.5
+2026-09-05,9,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,27,24.0
+2026-09-06,9,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Web,9,15.0
+2026-09-07,9,Grapadora,Pequeño material,Theta Seguros,Madrid,Comercial,9,12.0
+2026-09-09,9,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,36,24.0
+2026-09-11,9,Papel A4,Papel,Eta Ingeniería,Valladolid,Web,28,24.0
+2026-09-13,9,Toner impresora,Consumibles,Delta Formación,Salamanca,Comercial,3,68.0
+2026-09-14,9,Papel A4,Papel,Delta Formación,Salamanca,Comercial,24,24.0
+2026-09-15,9,Carpeta archivadora,Archivo,Acme S.L.,Salamanca,Comercial,40,5.5
+2026-09-15,9,Bolígrafo azul,Escritura,Eta Ingeniería,Valladolid,Web,12,15.0
+2026-09-15,9,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Comercial,40,5.5
+2026-09-17,9,Papel A4,Papel,Delta Formación,Salamanca,Comercial,11,24.0
+2026-09-17,9,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Comercial,11,15.0
+2026-09-19,9,Post-its,Papel,Delta Formación,Salamanca,Comercial,22,8.5
+2026-09-21,9,Grapadora,Pequeño material,Beta Consultores,Madrid,Web,10,12.0
+2026-09-22,9,Papel A4,Papel,Theta Seguros,Madrid,Web,26,24.0
+2026-09-23,9,Papel A4,Papel,Theta Seguros,Madrid,Comercial,32,24.0
+2026-09-25,9,Carpeta archivadora,Archivo,Beta Consultores,Madrid,Web,41,5.5
+2026-09-25,9,Grapadora,Pequeño material,Epsilon Retail,Madrid,Web,3,12.0
+2026-09-28,9,Papel A4,Papel,Acme S.L.,Salamanca,Web,12,24.0
+2026-10-01,10,Toner impresora,Consumibles,Zeta Abogados,Valencia,Web,2,68.0
+2026-10-02,10,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,24,24.0
+2026-10-02,10,Papel A4,Papel,Gamma Logística,Valladolid,Web,18,24.0
+2026-10-03,10,Carpeta archivadora,Archivo,Acme S.L.,Salamanca,Web,35,5.5
+2026-10-03,10,Toner impresora,Consumibles,Gamma Logística,Valladolid,Comercial,5,68.0
+2026-10-04,10,Post-its,Papel,Delta Formación,Salamanca,Web,24,8.5
+2026-10-04,10,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,32,24.0
+2026-10-05,10,Toner impresora,Consumibles,Delta Formación,Salamanca,Web,4,68.0
+2026-10-07,10,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,18,24.0
+2026-10-07,10,Bolígrafo azul,Escritura,Zeta Abogados,Valencia,Comercial,5,15.0
+2026-10-12,10,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,17,24.0
+2026-10-15,10,Papel A4,Papel,Zeta Abogados,Valencia,Comercial,34,24.0
+2026-10-16,10,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Comercial,42,5.5
+2026-10-19,10,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Web,11,15.0
+2026-10-21,10,Toner impresora,Consumibles,Delta Formación,Salamanca,Web,4,68.0
+2026-10-22,10,Carpeta archivadora,Archivo,Gamma Logística,Valladolid,Comercial,55,5.5
+2026-10-22,10,Bolígrafo azul,Escritura,Gamma Logística,Valladolid,Comercial,11,15.0
+2026-10-23,10,Bolígrafo azul,Escritura,Beta Consultores,Madrid,Comercial,10,15.0
+2026-10-25,10,Toner impresora,Consumibles,Theta Seguros,Madrid,Comercial,2,68.0
+2026-10-28,10,Carpeta archivadora,Archivo,Zeta Abogados,Valencia,Comercial,55,5.5
+2026-11-01,11,Carpeta archivadora,Archivo,Epsilon Retail,Madrid,Comercial,36,5.5
+2026-11-01,11,Post-its,Papel,Epsilon Retail,Madrid,Web,17,8.5
+2026-11-02,11,Carpeta archivadora,Archivo,Delta Formación,Salamanca,Comercial,47,5.5
+2026-11-06,11,Grapadora,Pequeño material,Delta Formación,Salamanca,Comercial,7,12.0
+2026-11-08,11,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,38,24.0
+2026-11-08,11,Grapadora,Pequeño material,Theta Seguros,Madrid,Web,8,12.0
+2026-11-09,11,Post-its,Papel,Eta Ingeniería,Valladolid,Comercial,15,8.5
+2026-11-09,11,Post-its,Papel,Theta Seguros,Madrid,Web,14,8.5
+2026-11-10,11,Carpeta archivadora,Archivo,Eta Ingeniería,Valladolid,Comercial,40,5.5
+2026-11-12,11,Toner impresora,Consumibles,Delta Formación,Salamanca,Comercial,4,68.0
+2026-11-17,11,Post-its,Papel,Zeta Abogados,Valencia,Web,21,8.5
+2026-11-18,11,Bolígrafo azul,Escritura,Eta Ingeniería,Valladolid,Web,8,15.0
+2026-11-20,11,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Web,6,15.0
+2026-11-21,11,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Web,7,15.0
+2026-11-21,11,Carpeta archivadora,Archivo,Theta Seguros,Madrid,Comercial,26,5.5
+2026-11-22,11,Papel A4,Papel,Epsilon Retail,Madrid,Web,35,24.0
+2026-11-22,11,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Web,10,15.0
+2026-11-23,11,Carpeta archivadora,Archivo,Epsilon Retail,Madrid,Web,59,5.5
+2026-11-27,11,Papel A4,Papel,Acme S.L.,Salamanca,Comercial,32,24.0
+2026-11-28,11,Toner impresora,Consumibles,Delta Formación,Salamanca,Comercial,3,68.0
+2026-12-02,12,Post-its,Papel,Eta Ingeniería,Valladolid,Web,13,8.5
+2026-12-03,12,Bolígrafo azul,Escritura,Epsilon Retail,Madrid,Comercial,12,15.0
+2026-12-03,12,Papel A4,Papel,Theta Seguros,Madrid,Comercial,12,24.0
+2026-12-04,12,Papel A4,Papel,Delta Formación,Salamanca,Comercial,24,24.0
+2026-12-04,12,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,29,24.0
+2026-12-06,12,Bolígrafo azul,Escritura,Eta Ingeniería,Valladolid,Comercial,5,15.0
+2026-12-06,12,Papel A4,Papel,Gamma Logística,Valladolid,Web,35,24.0
+2026-12-08,12,Post-its,Papel,Beta Consultores,Madrid,Comercial,25,8.5
+2026-12-10,12,Toner impresora,Consumibles,Beta Consultores,Madrid,Web,3,68.0
+2026-12-10,12,Papel A4,Papel,Eta Ingeniería,Valladolid,Web,32,24.0
+2026-12-12,12,Toner impresora,Consumibles,Acme S.L.,Salamanca,Comercial,2,68.0
+2026-12-12,12,Carpeta archivadora,Archivo,Beta Consultores,Madrid,Comercial,40,5.5
+2026-12-14,12,Bolígrafo azul,Escritura,Zeta Abogados,Valencia,Comercial,4,15.0
+2026-12-15,12,Bolígrafo azul,Escritura,Theta Seguros,Madrid,Comercial,4,15.0
+2026-12-17,12,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,27,24.0
+2026-12-22,12,Papel A4,Papel,Eta Ingeniería,Valladolid,Comercial,13,24.0
+2026-12-23,12,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Comercial,8,15.0
+2026-12-27,12,Grapadora,Pequeño material,Theta Seguros,Madrid,Comercial,4,12.0
+2026-12-28,12,Bolígrafo azul,Escritura,Delta Formación,Salamanca,Web,12,15.0
+2026-12-28,12,Toner impresora,Consumibles,Eta Ingeniería,Valladolid,Web,2,68.0
