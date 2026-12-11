@@ -1,6 +1,6 @@
-# Estadística y Programación para los Negocios — UPSA 2026-2027
+# Estadística y Programación para los Negocios I — UPSA 2026-2027
 
-Materiales de la asignatura **Estadística y Programación para los Negocios** del Grado en Administración y Dirección de Empresas (modalidad virtual) de la Universidad Pontificia de Salamanca, curso 2026-2027.
+Materiales de la asignatura **Estadística y Programación para los Negocios I** del Grado en Administración y Dirección de Empresas (modalidad virtual) de la Universidad Pontificia de Salamanca, curso 2026-2027.
 
 ## Sobre la asignatura
 
