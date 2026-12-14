@@ -10,18 +10,26 @@ La estadística vista en el semestre anterior sirve como campo de pruebas: lo qu
 
 ## Contenido del repositorio
 
-- **`cuadernos/`** — Cuadernos de Google Colab (`.ipynb`) con los materiales de cada unidad.
-- **`datos/`** — Conjuntos de datos (CSV) utilizados en los cuadernos y en los retos.
-- **`tutoriales/`** — Materiales complementarios, incluyendo el tutorial de configuración inicial del entorno.
+- **`Cuaderno_0_Bienvenida.ipynb`** — Cuaderno de bienvenida. Es el único que el alumno sube a mano a su Drive; desde él se descarga todo lo demás.
+- **`Unidad_1/` a `Unidad_6/`** — Cuadernos de Google Colab (`.ipynb`) de cada unidad y, al final, el cuaderno de ejercicios de la unidad.
+- **`Apuntes/`** — Apuntes de la asignatura y cuadernillo de ejercicios resueltos, en PDF.
+- **`datos/`** — Conjuntos de datos utilizados en los cuadernos.
+- **`lista_de_archivos.txt`** — Lista de los archivos que descarga el Cuaderno 0 y del lugar que ocupan en la carpeta del alumno.
 
 ## Cómo utilizar estos materiales
 
-Los cuadernos están pensados para abrirse directamente en Google Colab. Puedes:
+1. Sigue el tutorial de configuración inicial: crea en tu Google Drive la carpeta `UPSA_EPN1`, conecta Google Colaboratory a tu Drive, sube a esa carpeta el Cuaderno 0 y ábrelo con doble clic.
+2. Ejecuta las celdas del apartado de comprobación del Cuaderno 0. La del paso 4 descarga en `UPSA_EPN1` los cuadernos de las seis unidades, los apuntes, el cuadernillo y los datos, con esta estructura:
 
-1. **Descargar el cuaderno** (`.ipynb`) y subirlo a tu propio Colab desde **Archivo → Subir cuaderno**.
-2. **Abrirlo directamente desde GitHub en Colab** usando la URL del tipo `https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/main/cuadernos/NOMBRE.ipynb`.
+```
+UPSA_EPN1/
+├── Apuntes/
+├── Unidad_1/ … Unidad_6/
+├── Cuaderno_0_Bienvenida.ipynb
+└── ventas_2026.csv, ventas_2026.xlsx, ventas_2026_formato_es.csv, ventas_2026_revisar.csv
+```
 
-Los conjuntos de datos se cargan en los cuadernos desde su URL pública, por lo que no es necesario descargarlos manualmente.
+Si se vuelve a ejecutar, solo descarga los archivos que falten y nunca sustituye los que ya existen.
 
 ## Profesor
 
