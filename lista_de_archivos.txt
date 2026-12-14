@@ -2,7 +2,8 @@
 # Cada línea: ruta en este repositorio;ruta dentro de UPSA_EPN1
 Cuaderno_0_Bienvenida.ipynb;Cuaderno_0_Bienvenida.ipynb
 Apuntes_Estadistica_y_Programacion_para_los_Negocios_I.pdf;Apuntes/Apuntes_Estadistica_y_Programacion_para_los_Negocios_I.pdf
-Ejercicios_Estadistica_y_Programacion_para_los_Negocios_I.pdf;Apuntes/Ejercicios_Estadistica_y_Programacion_para_los_Negocios_I.pdf
+Cuadernillo_de_ejercicios.pdf;Apuntes/Cuadernillo_de_ejercicios.pdf
+Infografías de las unidades.pdf;Apuntes/Infografías de las unidades.pdf
 Cuaderno_1_1_El_entorno_Google_Colab.ipynb;Unidad_1/Cuaderno_1_1_El_entorno_Google_Colab.ipynb
 Cuaderno_1_2_Variables_tipos_y_expresiones.ipynb;Unidad_1/Cuaderno_1_2_Variables_tipos_y_expresiones.ipynb
 Cuaderno_1_3_Un_primer_analisis_exploratorio.ipynb;Unidad_1/Cuaderno_1_3_Un_primer_analisis_exploratorio.ipynb
@@ -35,4 +36,4 @@ Ejercicios_Unidad_6.ipynb;Unidad_6/Ejercicios_Unidad_6.ipynb
 datos/ventas_2026.csv;ventas_2026.csv
 datos/ventas_2026.xlsx;ventas_2026.xlsx
 datos/ventas_2026_formato_es.csv;ventas_2026_formato_es.csv
-datos/ventas_2026_revisar.csv;ventas_2026_revisar.csv
+ventas_2026_revisar.csv;ventas_2026_revisar.csv
