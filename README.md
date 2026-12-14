@@ -10,11 +10,10 @@ La estadística vista en el semestre anterior sirve como campo de pruebas: lo qu
 
 ## Contenido del repositorio
 
-- **`Cuaderno_0_Bienvenida.ipynb`** — Cuaderno de bienvenida. Es el único que el alumno sube a mano a su Drive; desde él se descarga todo lo demás.
-- **`Unidad_1/` a `Unidad_6/`** — Cuadernos de Google Colab (`.ipynb`) de cada unidad y, al final, el cuaderno de ejercicios de la unidad.
-- **`Apuntes/`** — Apuntes de la asignatura y cuadernillo de ejercicios resueltos, en PDF.
-- **`datos/`** — Conjuntos de datos utilizados en los cuadernos.
-- **`lista_de_archivos.txt`** — Lista de los archivos que descarga el Cuaderno 0 y del lugar que ocupan en la carpeta del alumno.
+- **Cuadernos de Google Colab** (`.ipynb`): el de bienvenida (`Cuaderno_0_Bienvenida.ipynb`), los de cada unidad (`Cuaderno_N_M_…`) y los de ejercicios (`Ejercicios_Unidad_N.ipynb`). El Cuaderno 0 es el único que el alumno sube a mano a su Drive; desde él se descarga todo lo demás.
+- **Apuntes y cuadernillo de ejercicios resueltos**, en PDF.
+- **`datos/`**: conjuntos de datos utilizados en los cuadernos.
+- **`lista_de_archivos.txt`**: archivos que descarga el Cuaderno 0 y lugar que ocupa cada uno en la carpeta del alumno, organizada por unidades.
 
 ## Cómo utilizar estos materiales
 
