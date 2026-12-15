@@ -1,7 +1,7 @@
 # Material que descarga el Cuaderno 0 en la carpeta UPSA_EPN1 del alumno.
 # Cada línea: ruta en este repositorio;ruta dentro de UPSA_EPN1
 Cuaderno_0_Bienvenida.ipynb;Cuaderno_0_Bienvenida.ipynb
-Apuntes_Estadistica_y_Programacion_para_los_Negocios_I.pdf;Apuntes/Apuntes_Estadistica_y_Programacion_para_los_Negocios_I.pdf
+Apuntes_UPSA_EPN1.pdf;Apuntes/Apuntes_UPSA_EPN1.pdf
 Cuadernillo_de_ejercicios.pdf;Apuntes/Cuadernillo_de_ejercicios.pdf
 Infografías de las unidades.pdf;Apuntes/Infografías de las unidades.pdf
 Cuaderno_1_1_El_entorno_Google_Colab.ipynb;Unidad_1/Cuaderno_1_1_El_entorno_Google_Colab.ipynb
